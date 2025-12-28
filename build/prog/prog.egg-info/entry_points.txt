@@ -1,0 +1,3 @@
+[console_scripts]
+controller = prog.controller_node:main
+operator = prog.operator_node:main

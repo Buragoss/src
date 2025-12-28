@@ -1,0 +1,31 @@
+[0.269s] Invoking command in '/Users/vyacheslav/ros2_ws/src/prog': CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/vyacheslav/ros2_ws/src/prog/build/prog/prefix_override:/opt/homebrew/Caskroom/miniconda/base/envs/ros_humble/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env /opt/homebrew/Caskroom/miniconda/base/envs/ros_humble/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/prog build --build-base /Users/vyacheslav/ros2_ws/src/prog/build/prog/build install --record /Users/vyacheslav/ros2_ws/src/prog/build/prog/install.log --single-version-externally-managed install_data
+[0.373s] running egg_info
+[0.378s] writing build/prog/prog.egg-info/PKG-INFO
+[0.379s] writing dependency_links to build/prog/prog.egg-info/dependency_links.txt
+[0.379s] writing entry points to build/prog/prog.egg-info/entry_points.txt
+[0.379s] writing requirements to build/prog/prog.egg-info/requires.txt
+[0.379s] writing top-level names to build/prog/prog.egg-info/top_level.txt
+[0.391s] reading manifest file 'build/prog/prog.egg-info/SOURCES.txt'
+[0.392s] writing manifest file 'build/prog/prog.egg-info/SOURCES.txt'
+[0.392s] running build
+[0.392s] running build_py
+[0.392s] copying prog/line_model.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+[0.392s] copying prog/__init__.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+[0.392s] copying prog/operator_node.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+[0.392s] copying prog/robot_adapter.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+[0.393s] copying prog/controller_node.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+[0.393s] running install
+[0.395s] running install_lib
+[0.402s] running install_data
+[0.402s] copying resource/prog -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/ament_index/resource_index/packages
+[0.402s] copying package.xml -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/prog
+[0.403s] copying launch/system.launch.py -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/prog/launch
+[0.403s] copying config/params.yaml -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/prog/config
+[0.403s] running install_egg_info
+[0.410s] removing '/Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/python3.11/site-packages/prog-0.0.1-py3.11.egg-info' (and everything under it)
+[0.410s] Copying build/prog/prog.egg-info to /Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/python3.11/site-packages/prog-0.0.1-py3.11.egg-info
+[0.411s] running install_scripts
+[0.424s] Installing controller script to /Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/prog
+[0.424s] Installing operator script to /Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/prog
+[0.424s] writing list of installed files to '/Users/vyacheslav/ros2_ws/src/prog/build/prog/install.log'
+[0.434s] Invoked command in '/Users/vyacheslav/ros2_ws/src/prog' returned '0': CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/vyacheslav/ros2_ws/src/prog/build/prog/prefix_override:/opt/homebrew/Caskroom/miniconda/base/envs/ros_humble/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env /opt/homebrew/Caskroom/miniconda/base/envs/ros_humble/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/prog build --build-base /Users/vyacheslav/ros2_ws/src/prog/build/prog/build install --record /Users/vyacheslav/ros2_ws/src/prog/build/prog/install.log --single-version-externally-managed install_data

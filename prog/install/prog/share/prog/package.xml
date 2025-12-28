@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>prog</name>
+  <version>0.0.1</version>
+  <description>ROS 2 реализация линейного робота — следование линии (вариант 1)</description>
+  <maintainer email="student@example.com">Student</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

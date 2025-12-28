@@ -1,0 +1,6 @@
+line_controller:
+  ros__parameters:
+    rate_hz: 25.0
+    kp: 0.85
+    ki: 0.02
+    kd: 0.25

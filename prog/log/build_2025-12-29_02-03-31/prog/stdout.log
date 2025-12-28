@@ -1,0 +1,29 @@
+running egg_info
+writing build/prog/prog.egg-info/PKG-INFO
+writing dependency_links to build/prog/prog.egg-info/dependency_links.txt
+writing entry points to build/prog/prog.egg-info/entry_points.txt
+writing requirements to build/prog/prog.egg-info/requires.txt
+writing top-level names to build/prog/prog.egg-info/top_level.txt
+reading manifest file 'build/prog/prog.egg-info/SOURCES.txt'
+writing manifest file 'build/prog/prog.egg-info/SOURCES.txt'
+running build
+running build_py
+copying prog/line_model.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+copying prog/__init__.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+copying prog/operator_node.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+copying prog/robot_adapter.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+copying prog/controller_node.py -> /Users/vyacheslav/ros2_ws/src/prog/build/prog/build/lib/prog
+running install
+running install_lib
+running install_data
+copying resource/prog -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/ament_index/resource_index/packages
+copying package.xml -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/prog
+copying launch/system.launch.py -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/prog/launch
+copying config/params.yaml -> /Users/vyacheslav/ros2_ws/src/prog/install/prog/share/prog/config
+running install_egg_info
+removing '/Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/python3.11/site-packages/prog-0.0.1-py3.11.egg-info' (and everything under it)
+Copying build/prog/prog.egg-info to /Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/python3.11/site-packages/prog-0.0.1-py3.11.egg-info
+running install_scripts
+Installing controller script to /Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/prog
+Installing operator script to /Users/vyacheslav/ros2_ws/src/prog/install/prog/lib/prog
+writing list of installed files to '/Users/vyacheslav/ros2_ws/src/prog/build/prog/install.log'
